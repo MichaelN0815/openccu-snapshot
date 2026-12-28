@@ -1,16 +1,31 @@
 <!-- markdownlint-disable -->
 
-# Snapshot 3.89.16.20261227-b93a8ee
+# Snapshot 3.89.16.20261228-8bcadcf
 
-OpenCCU-Base: 5eec834
+OpenCCU-Base: f1fa5ae
 
-## New since snapshot 3.89.16.20261226-9fe1cfa
+## New since snapshot 3.89.16.20261227-b93a8ee
+
+### OpenCCU
+
+- no changes
+
+### OpenCCU-Base
+
+- [#574](https://github.com/OpenCCU/OpenCCU-Base/pull/574) webui: keep the Sunday of a weekly time module
+- [#568](https://github.com/OpenCCU/OpenCCU-Base/pull/568) webui: prevent code injection in JSDoc @​json comments
+- [#570](https://github.com/OpenCCU/OpenCCU-Base/pull/570) webui: filter for devices and channels without a room or function
+
+## Already in earlier snapshots since release 3.89.16.20261223
 
 ### OpenCCU
 
 - [#4976](https://github.com/OpenCCU/OpenCCU/pull/4976) rfd: let rfd notice when the HB-RF-ETH is not connected
 - [#4977](https://github.com/OpenCCU/OpenCCU/pull/4977) monit: resume the eth0 monitoring after the link was lost
 - [#4971](https://github.com/OpenCCU/OpenCCU/pull/4971) log4j2.xml: send valid RFC 5424 messages of the HmIP server to LOGHOST
+- [#4958](https://github.com/OpenCCU/OpenCCU/pull/4958) bump kernel-upstream to 6.18.71
+- [#4965](https://github.com/OpenCCU/OpenCCU/pull/4965) fix(addons): ignore answers of an addon update URL that are no version
+- [#4956](https://github.com/OpenCCU/OpenCCU/pull/4956) fix(ssh): allow the password login of current SSH clients
 
 ### OpenCCU-Base
 
@@ -32,15 +47,3 @@ OpenCCU-Base: 5eec834
 - [#547](https://github.com/OpenCCU/OpenCCU-Base/pull/547) webui: name each condition "any value" of a device without value prefixes
 - [#542](https://github.com/OpenCCU/OpenCCU-Base/pull/542) webui: keep the head of the selection dialogs visible
 - [#543](https://github.com/OpenCCU/OpenCCU-Base/pull/543) webui: add the missing space before a condition "any value"
-
-## Already in earlier snapshots since release 3.89.16.20261223
-
-### OpenCCU
-
-- [#4958](https://github.com/OpenCCU/OpenCCU/pull/4958) bump kernel-upstream to 6.18.71
-- [#4965](https://github.com/OpenCCU/OpenCCU/pull/4965) fix(addons): ignore answers of an addon update URL that are no version
-- [#4956](https://github.com/OpenCCU/OpenCCU/pull/4956) fix(ssh): allow the password login of current SSH clients
-
-### OpenCCU-Base
-
-- no changes
