@@ -1,10 +1,10 @@
 <!-- markdownlint-disable -->
 
-# Snapshot 3.89.16.20261228-8bcadcf
+# Snapshot 3.89.16.20261230-044ce49
 
-OpenCCU-Base: f1fa5ae
+OpenCCU-Base: dcd29dc
 
-## New since snapshot 3.89.16.20261227-b93a8ee
+## New since snapshot 3.89.16.20261228-8bcadcf
 
 ### OpenCCU
 
@@ -12,9 +12,16 @@ OpenCCU-Base: f1fa5ae
 
 ### OpenCCU-Base
 
-- [#574](https://github.com/OpenCCU/OpenCCU-Base/pull/574) webui: keep the Sunday of a weekly time module
-- [#568](https://github.com/OpenCCU/OpenCCU-Base/pull/568) webui: prevent code injection in JSDoc @​json comments
-- [#570](https://github.com/OpenCCU/OpenCCU-Base/pull/570) webui: filter for devices and channels without a room or function
+- [#590](https://github.com/OpenCCU/OpenCCU-Base/pull/590) ReGaHss: update binaries to R1.00.0388.0292
+- [#577](https://github.com/OpenCCU/OpenCCU-Base/pull/577) devicetypes: correct the HM-ES-TX-WM gas flow unit
+- [#582](https://github.com/OpenCCU/OpenCCU-Base/pull/582) webui: show only real changes as last change of a channel
+- [#581](https://github.com/OpenCCU/OpenCCU-Base/pull/581) webui: detect the profile of saved contact/switch links
+- [#579](https://github.com/OpenCCU/OpenCCU-Base/pull/579) webui: create the counter programs of new devices with a valid condition
+- [#580](https://github.com/OpenCCU/OpenCCU-Base/pull/580) webui: pass parameters of actions instead of scripts
+- [#566](https://github.com/OpenCCU/OpenCCU-Base/pull/566) webui: show the RSSI values of the used gateway in the device list
+- [#576](https://github.com/OpenCCU/OpenCCU-Base/pull/576) rfd: switch on AES for channel 0 if only another channel uses it
+- [#567](https://github.com/OpenCCU/OpenCCU-Base/pull/567) rfd: use another interface while the one of a roaming device is not connected
+- [#575](https://github.com/OpenCCU/OpenCCU-Base/pull/575) webui: update the CodeMirror bundle (codemirror 6.0.2)
 
 ## Already in earlier snapshots since release 3.89.16.20261223
 
@@ -29,6 +36,9 @@ OpenCCU-Base: f1fa5ae
 
 ### OpenCCU-Base
 
+- [#574](https://github.com/OpenCCU/OpenCCU-Base/pull/574) webui: keep the Sunday of a weekly time module
+- [#568](https://github.com/OpenCCU/OpenCCU-Base/pull/568) webui: prevent code injection in JSDoc @​json comments
+- [#570](https://github.com/OpenCCU/OpenCCU-Base/pull/570) webui: filter for devices and channels without a room or function
 - [#569](https://github.com/OpenCCU/OpenCCU-Base/pull/569) webui: keep the room and function filter while creating a direct link
 - [#571](https://github.com/OpenCCU/OpenCCU-Base/pull/571) ReGaHss: update binaries to R1.00.0388.0291
 - [#555](https://github.com/OpenCCU/OpenCCU-Base/pull/555) webui: name the data point of "any value" in the program list
