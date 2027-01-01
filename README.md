@@ -1,28 +1,25 @@
 <!-- markdownlint-disable -->
 
-# Snapshot 3.89.16.20261231-c260177
+# Snapshot 3.89.16.20270101-bac65eb
 
 OpenCCU-Base: 531a939
 
-## New since snapshot 3.89.16.20261230-044ce49
+## New since snapshot 3.89.16.20261231-c260177
 
 ### OpenCCU
 
-- [#5004](https://github.com/OpenCCU/OpenCCU/pull/5004) remove the leftovers of the old PDA interface (/pda)
-- [#5003](https://github.com/OpenCCU/OpenCCU/pull/5003) build(deps): bump peter-evans/create-pull-request from 8.1.4 to 8.1.5
+- [#5006](https://github.com/OpenCCU/OpenCCU/pull/5006) monit: run the internet check once per minute
 
 ### OpenCCU-Base
 
-- [#595](https://github.com/OpenCCU/OpenCCU-Base/pull/595) webui: remove unused dialogs and the old PDA interface
-- [#592](https://github.com/OpenCCU/OpenCCU-Base/pull/592) webui: filter the list of direct links
-- [#553](https://github.com/OpenCCU/OpenCCU-Base/pull/553) webui: fix print issue with safari browser
-- [#554](https://github.com/OpenCCU/OpenCCU-Base/pull/554) webui: offer the script editor only for script activities
-- [#591](https://github.com/OpenCCU/OpenCCU-Base/pull/591) webui: keep dialogs reachable while they are dragged
+- no changes
 
 ## Already in earlier snapshots since release 3.89.16.20261223
 
 ### OpenCCU
 
+- [#5004](https://github.com/OpenCCU/OpenCCU/pull/5004) remove the leftovers of the old PDA interface (/pda)
+- [#5003](https://github.com/OpenCCU/OpenCCU/pull/5003) build(deps): bump peter-evans/create-pull-request from 8.1.4 to 8.1.5
 - [#4976](https://github.com/OpenCCU/OpenCCU/pull/4976) rfd: let rfd notice when the HB-RF-ETH is not connected
 - [#4977](https://github.com/OpenCCU/OpenCCU/pull/4977) monit: resume the eth0 monitoring after the link was lost
 - [#4971](https://github.com/OpenCCU/OpenCCU/pull/4971) log4j2.xml: send valid RFC 5424 messages of the HmIP server to LOGHOST
@@ -32,6 +29,11 @@ OpenCCU-Base: 531a939
 
 ### OpenCCU-Base
 
+- [#595](https://github.com/OpenCCU/OpenCCU-Base/pull/595) webui: remove unused dialogs and the old PDA interface
+- [#592](https://github.com/OpenCCU/OpenCCU-Base/pull/592) webui: filter the list of direct links
+- [#553](https://github.com/OpenCCU/OpenCCU-Base/pull/553) webui: fix print issue with safari browser
+- [#554](https://github.com/OpenCCU/OpenCCU-Base/pull/554) webui: offer the script editor only for script activities
+- [#591](https://github.com/OpenCCU/OpenCCU-Base/pull/591) webui: keep dialogs reachable while they are dragged
 - [#590](https://github.com/OpenCCU/OpenCCU-Base/pull/590) ReGaHss: update binaries to R1.00.0388.0292
 - [#577](https://github.com/OpenCCU/OpenCCU-Base/pull/577) devicetypes: correct the HM-ES-TX-WM gas flow unit
 - [#582](https://github.com/OpenCCU/OpenCCU-Base/pull/582) webui: show only real changes as last change of a channel
