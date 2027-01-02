@@ -1,23 +1,38 @@
 <!-- markdownlint-disable -->
 
-# Snapshot 3.89.16.20270101-bac65eb
+# Snapshot 3.89.16.20270102-fb5ce31
 
-OpenCCU-Base: 531a939
+OpenCCU-Base: 64af1b3
 
-## New since snapshot 3.89.16.20261231-c260177
+## New since snapshot 3.89.16.20270101-bac65eb
 
 ### OpenCCU
 
-- [#5006](https://github.com/OpenCCU/OpenCCU/pull/5006) monit: run the internet check once per minute
+- [#5014](https://github.com/OpenCCU/OpenCCU/pull/5014) nut: build nut-scanner
+- [#5013](https://github.com/OpenCCU/OpenCCU/pull/5013) monit: log the wakeup by a cron-style rule as debug message only
 
 ### OpenCCU-Base
 
-- no changes
+- [#612](https://github.com/OpenCCU/OpenCCU-Base/pull/612) ReGaHss: update binaries to R1.00.0388.0293
+- [#602](https://github.com/OpenCCU/OpenCCU-Base/pull/602) webui: check the user level in the actions of the pages under /esp
+- [#606](https://github.com/OpenCCU/OpenCCU-Base/pull/606) rfd: set the AES keys again if an interface did not answer at the start
+- [#530](https://github.com/OpenCCU/OpenCCU-Base/pull/530) webui: improve the help page and buttons in head line
+- [#552](https://github.com/OpenCCU/OpenCCU-Base/pull/552) webui: keep the cell lines of the sticky head in selection dialogs while scrolling
+- [#540](https://github.com/OpenCCU/OpenCCU-Base/pull/540) webui: improve program list performance by avoiding redundant translations
+- [#589](https://github.com/OpenCCU/OpenCCU-Base/pull/589) rfd: keep a LAN gateway that does not answer while rfd starts
+- [#605](https://github.com/OpenCCU/OpenCCU-Base/pull/605) webui: find channel names with the name filter of the device list
+- [#604](https://github.com/OpenCCU/OpenCCU-Base/pull/604) ssdpd: limit the delay of the answers to searches
+- [#603](https://github.com/OpenCCU/OpenCCU-Base/pull/603) webui: sort and filter the interface assignment of the LAN gateways
+- [#599](https://github.com/OpenCCU/OpenCCU-Base/pull/599) webui: show the device status flags as colored icons with a tooltip
+- [#584](https://github.com/OpenCCU/OpenCCU-Base/pull/584) rfd: start an interface that does not answer the BidCoS address
+- [#597](https://github.com/OpenCCU/OpenCCU-Base/pull/597) hss\_led, webui: leave the internet check to monit
+- [#596](https://github.com/OpenCCU/OpenCCU-Base/pull/596) webui: scroll wide lists instead of widening the page
 
 ## Already in earlier snapshots since release 3.89.16.20261223
 
 ### OpenCCU
 
+- [#5006](https://github.com/OpenCCU/OpenCCU/pull/5006) monit: run the internet check once per minute
 - [#5004](https://github.com/OpenCCU/OpenCCU/pull/5004) remove the leftovers of the old PDA interface (/pda)
 - [#5003](https://github.com/OpenCCU/OpenCCU/pull/5003) build(deps): bump peter-evans/create-pull-request from 8.1.4 to 8.1.5
 - [#4976](https://github.com/OpenCCU/OpenCCU/pull/4976) rfd: let rfd notice when the HB-RF-ETH is not connected
